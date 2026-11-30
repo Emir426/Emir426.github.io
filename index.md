@@ -47,7 +47,3 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | Quick sort | O(n log n) | O(n²) |
 
 ---
-
-## 💡 My favorite lab
-
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
