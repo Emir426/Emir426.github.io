@@ -1,5 +1,5 @@
 ---
-title: YOUR NAME
+title: EMİR
 ---
 
 # Hi, I'm Emir Denizci ✏️
