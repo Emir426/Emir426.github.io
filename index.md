@@ -9,7 +9,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/YOUR-USERNAME)  · emir.denizci@bahcesehir.edu.tr
+📫 [GitHub](https://github.com/Emir426)  · emir.denizci@bahcesehir.edu.tr
 
 ---
 
